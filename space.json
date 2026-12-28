@@ -1,0 +1,8 @@
+{
+  "description": "A VRM 3D VTuber chat space using three-vrm.",
+  "entry": "client/dist/index.html",
+  "name": "VRM VTuber",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "vrm-vtuber"
+}

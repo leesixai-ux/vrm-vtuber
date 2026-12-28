@@ -1,0 +1,26 @@
+# Secrets / local config
+.env
+*.env
+!.env.example
+
+# Runtime data — never commit history, voice, scene images, models
+app.db
+app.db-*
+blobs/
+shared/voice/*
+shared/scene/*
+!shared/voice/.gitkeep
+!shared/scene/.gitkeep
+*.vrm
+client/src/assets/*.bin
+
+# Build output / deps
+node_modules/
+client/dist/
+server/dist/
+server/.generated/
+.space-build*/
+audits/
+.bun-cache/
+*.tsbuildinfo*
+__pycache__/
